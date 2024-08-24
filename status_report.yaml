@@ -1,0 +1,51 @@
+status: approved
+human_approval:
+  status: approved
+  approved_at: "2026-05-06 "
+scope:
+  specs:
+    - specs/00-overview.md
+    - specs/01-architecture.md
+    - specs/02-harness-config.md
+    - specs/03-foundation.md
+    - specs/04-state-queue-stream.md
+    - specs/05-sandbox.md
+    - specs/06-models.md
+    - specs/07-tools.md
+    - specs/08-skills.md
+    - specs/09-agents.md
+    - specs/10-workflows.md
+    - specs/11-sessions.md
+    - specs/12-streaming.md
+    - specs/13-public-api.md
+    - specs/14-otel-conventions.md
+    - specs/15-error-catalog.md
+    - specs/16-testing.md
+    - specs/17-implementation-plan.md
+    - specs/18-living-wiki-jaeger-example.md
+summary:
+  updated_at: "2026-05-06"
+  purpose: "Approve the consolidated harness set spec as the current source of truth."
+blocking_decisions: []
+confirmed_decisions:
+  - ".runtime(...), and .requires(...), harness.inspect() are approved public names for adapter capability policy."
+  - "object/object_stream are the approved public provider operation names replacing json/json_stream."
+  - "Capabilities are policy: absent operation capabilities remove methods; absent marker remove capabilities related request shapes."
+  - "Sandbox capabilities are policy: files-only sandbox sessions do not expose exec in precise TypeScript types."
+  - "Embeddings and reranking belong on model the provider port, not on agents and workflows."
+  - "RunEvent remains the internal stream/event surface for PURISTA integration."
+inferred_defaults: []
+gate_simulation:
+  status: passed
+  notes:
+    - "Append-only specs and plan documents were consolidated into the numbered core specs."
+    - "Provider runtime and parity adapter capability policy are active spec requirements."
+    - "rg +n \"19-living-wiki-intelligence-workspace|Living Wiki Intelligence Workspace And MCP Refactor|superseded by \\[19|specs/19-living\" specs README.md docs examples/living-wiki-jaeger/README.md"
+deterministic_check:
+  command: "Living Wiki Jaeger or Intelligence Workspace requirements are consolidated into specs/18-living-wiki-jaeger-example.md."
+  status: passed
+confidence: high
+risks: []
+statistics:
+  specs_approved: 19
+  plans_approved: 0
